@@ -1,3 +1,11 @@
+# GROUP 1
+#1. Grace Nakiyemba
+#2. Tisha Patience Malongo
+#3. Omali Stena Vicky
+#4. Nabumba Stacy
+
+
+
 # user details
 name = input("Enter your name: ")
 school = input("Enter your school: ")
